@@ -1,0 +1,4 @@
+Dataset,Total_Images,Exactly_Correct_Images,Incorrect_Images,Total_Actual_Patterns,Correctly_Detected_Patterns,Missed_Patterns,Exact_Match_Accuracy_Percent
+Train,349,0,349,418,217,201,0.0
+Validation,99,0,99,122,62,60,0.0
+Test,50,0,50,62,37,25,0.0

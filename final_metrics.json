@@ -1,0 +1,15 @@
+{
+  "model": "Raw CNN Multi-label Classification",
+  "total_classes": 21,
+  "training_images": 349,
+  "validation_images": 99,
+  "testing_images": 50,
+  "exact_match_accuracy": 0.0,
+  "label_accuracy": 0.6257142857142857,
+  "micro_precision": 0.09135802469135802,
+  "micro_recall": 0.5967741935483871,
+  "micro_f1": 0.15845824411134904,
+  "macro_f1": 0.12247450869004756,
+  "macro_auc_evaluable_classes": 0.49491602404652485,
+  "micro_auc": 0.5899177223455662
+}
